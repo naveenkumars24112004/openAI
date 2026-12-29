@@ -1,1 +1,1 @@
-# openAI
+# codex
